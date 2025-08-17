@@ -1,0 +1,185 @@
+*{
+    box-sizing: border-box;
+}
+body {
+      background-color: #ffffff;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+      margin: 0;
+    }
+
+    .gold-text {
+      background: linear-gradient(90deg, #D4AF37, #b8860b, #FFD700);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+
+    }
+
+    .elementa {
+      font-family: 'Tangerine', serif;
+      font-size: 35px;
+    }
+    .hero-section {
+      background-image: url('https://img.freepik.com/free-photo/top-view-table-full-delicious-food-composition_23-2149141352.jpg'); 
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      position: relative;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-overlay {
+      background-color: rgba(0, 0, 0, 0.5); /* dark overlay */
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-section .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: bold;
+      background-color: #0a0a0a;
+      border: none;
+      color: #DAA520;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: backgroung 0.3s ease;
+    }
+
+    .hero-section .btn:hover{
+      background: linear-gradient(45deg, #FFD700, #FFC300, #FFB700);
+      color: black;
+      box-shadow: 0 0 15px 4px rgba(255, 215, 0, 0.5);
+      border-color: #FFD700;
+    }
+    .hero-image {
+      max-width: 500px; 
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 0 10px rgba(0,0,0,0.4));
+    }
+    .container .text-center1{
+      font-family: 'Tangerine', serif;
+      font-size: 60px;
+      font-weight: 40;
+      background: linear-gradient(90deg, #D4AF37,#ffc300,#FFD700);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .container .text-center2{
+      font-family: 'Tangerine', serif;
+      font-size: 40px;
+      background: linear-gradient(90deg, #D4AF37,#ffc300,#FFD700);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    section.about-section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      font-family: 'Tangerine', serif;
+      font-size: 50px;
+      background: linear-gradient(90deg, #D4AF37,#ffc300,#FFD700);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    section.about-section p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    section.about-section img {
+      max-width: 100%;
+      width: 700px;
+      height: 350px;
+      margin-top: 10px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(235, 145, 55, 0.1);
+    }
+    .contact-section {
+      background: url('https://theozencollection.com/maadhoo/_next/image?url=https%3A%2F%2Ftoc-ucmsapi.theozencollection.com%2FTOC%2Fimages%2FrestaurantImagedc16a584-5f45-4e9a-8ad8-b7d8e3cd96a4blob.png&w=3840&q=75') no-repeat center center/cover;
+      position: relative;
+      color: white;
+      padding: 60px 0;
+    }
+
+    .contact-section::before {
+     content: "";
+     position: absolute;
+     top: 0; left: 0; right: 0; bottom: 0;
+     background: rgba(2, 5, 1, 0.5); /* dark overlay for contrast*/ 
+     z-index: 0;
+    }
+
+   .contact-section > .container {
+     position: relative;
+     z-index: 1;
+   }
+
+/* Make input backgrounds slightly transparent */
+   .contact-section .form-control,
+   .contact-section .form-select {
+     background-color: rgba(255, 255, 255, 0.15);
+     border: none;
+     color: black;
+   }
+
+   .contact-section .form-control::placeholder {
+     color: black;
+   }
+   .contact-section label {
+     color: #f0f0f0;
+   }
+   .heading{
+     margin-bottom: 20px;
+     font-family: 'Tangerine', serif;
+     font-size: 50px;
+     background: linear-gradient(90deg, #D4AF37,#ffc300,#FFD700);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+   }
+   .contact-section .btn{
+     display: inline-block;
+     margin-top: 20px;
+     padding: 12px 28px;
+     font-size: 1rem;
+     font-weight: bold;
+     background-color: #0a0a0a;
+     border: none;
+     color: #DAA520;
+     border-radius: 30px;
+     text-decoration: none;
+     box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+     transition: backgroung 0.3s ease;
+   }
+   .contact-section .btn:hover{
+     background: linear-gradient(45deg, #FFD700, #FFC300, #FFB700);
+     color: black;
+     box-shadow: 0 0 15px 4px rgba(255, 215, 0, 0.5);
+     border-color: #FFD700;
+   }
+   .footer .icons{
+     background: linear-gradient(45deg, #FFD700, #FFC300, #FFB700);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+   }
